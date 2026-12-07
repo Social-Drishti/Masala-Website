@@ -45,7 +45,7 @@ section{padding:64px 0}.ttl{text-align:center;margin-bottom:34px}.ttl small{disp
 .ph{text-align:center;padding:52px 0 34px;background:var(--p);color:#fff}.ph h1{font-size:clamp(36px,6vw,64px)}.ph small{font:800 20px 'Baloo 2';color:var(--y)}.ph p{max-width:560px;margin:12px auto 0;font-size:18px}
 .fm{display:grid;gap:12px}.fm input,.fm textarea{border:3px solid #2a1200;border-radius:14px;background:#fffaf0;color:#2a1200;padding:12px;font:inherit}.fm button{border:3px solid #2a1200;border-radius:99px;background:var(--p);color:#fff;padding:11px;font:800 17px 'Baloo 2';cursor:pointer;box-shadow:4px 4px 0 #2a1200}
 .info{border:3px solid var(--ink);border-radius:20px;padding:26px;background:var(--card);box-shadow:6px 6px 0 var(--ink)}.info h3{margin-bottom:10px}.info p{margin:6px 0}
-.photo{border:3px solid #2a1200;border-radius:22px;overflow:hidden;box-shadow:5px 5px 0 #2a1200;transform:rotate(.75deg);background:#2a1200}.photo img{display:block;width:100%;height:auto}.stk{z-index:2}
+.photo{overflow:hidden;transform:rotate(.75deg);}.photo img{display:block;width:100%;height:auto}.stk{z-index:2}
 .pv{height:auto;display:block;padding:0}.pv img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}.pv small{position:absolute;right:12px;bottom:12px;margin:0}
 .view[hidden]{display:none}
 .pc,.cu a,.rc,.btn{transition:transform .2s,box-shadow .2s,background .2s}
