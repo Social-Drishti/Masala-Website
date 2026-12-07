@@ -17,8 +17,8 @@ header nav{display:flex;gap:22px;font:600 16px 'Baloo 2';overflow-x:auto}header 
 .cart{background:var(--y);color:#2a1200;border:3px solid #2a1200;border-radius:99px;padding:4px 16px;font:800 15px 'Baloo 2';cursor:pointer;box-shadow:3px 3px 0 #2a1200}
 .btn{display:inline-block;border:3px solid #2a1200;border-radius:99px;padding:10px 24px;font:800 16px 'Baloo 2';box-shadow:4px 4px 0 #2a1200;margin:0 12px 12px 0;cursor:pointer;background:#fffaf0;color:#2a1200;position:relative}.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 #2a1200}
 .btn.p{background:var(--p);color:#fff}.btn.p:hover{background:#ffd8a6;color:#2a1200}.btn.y{background:var(--y)}.btn.y:hover{background:#ffe6c5;color:#2a1200}.btn.t{background:var(--t);color:#fff}.btn:disabled{opacity:.5;cursor:not-allowed}
-.hero{background:radial-gradient(#2a120014 2px,transparent 2.5px) 0 0/22px 22px,radial-gradient(90% 120% at 78% 8%,#ffe6a6 0,#fff8e8 55%);color:#2a1200;overflow:hidden;border-bottom:6px solid var(--y)}
-.hero:hover{background:radial-gradient(#2a120014 2px,transparent 2.5px) 0 0/22px 22px,radial-gradient(90% 120% at 78% 8%,#ffecb3 0,#fff8e8 55%)}
+.hero{background:radial-gradient(90% 120% at 78% 8%,#ffe6a6 0,#fff8e8 55%);color:#2a1200;overflow:hidden;border-bottom:6px solid var(--y)}
+.hero:hover{background:radial-gradient(90% 120% at 78% 8%,#ffecb3 0,#fff8e8 55%)}
 .hero .w{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;padding-top:44px;padding-bottom:56px}
 .tag{display:inline-block;background:#2a1200;color:var(--y);border-radius:8px;padding:2px 14px;font:600 14px 'Baloo 2';margin-bottom:16px;transform:rotate(-1.5deg)}
 .tag:hover{animation:pulse 2s ease-in-out}@media (prefers-reduced-motion:reduce){.tag:hover{animation:none}}@keyframes pulse{0%{transform:scale(1)}50%{transform:scale(1.04)}100%{transform:scale(1)}}
