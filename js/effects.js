@@ -10,5 +10,8 @@ addEventListener('scroll',()=>{const h=document.documentElement;$('#bar').style.
 fd();dr();g();addEventListener('hashchange',()=>{od(false);r();setTimeout(rvl,50)});r();rvl();
 
 // Interactive tilt and click burst for the hero photo (respects prefers-reduced-motion)
-(()=>{const reduced=matchMedia('(prefers-reduced-motion:reduce)').matches;if(reduced)return;const hero=document.querySelector('.hero');if(!hero)return;const photo=document.querySelector('.photo');if(!photo)return;let mmHandler;const setTilt=(e)=>{const rect=hero.getBoundingClientRect();const x=e.clientX-rect.left-rect.width/2;const y=e.clientY-rect.top-rect.height/2;const max=2;// degrees const tilt= (x/(rect.width/2))*max; photo.style.setProperty('--photo-tilt',`${tilt.toFixed(3)}deg`);};hero.addEventListener('mousemove',setTilt);hero.addEventListener('mouseleave',()=>{photo.style.removeProperty('--photo-tilt');});// Spice burst on hero photo click (respects prefers-reduced-motion)
-photo.addEventListener('click',()=>{if(!photo.dataset.burst&&!reduced){burst(photo);photo.dataset.burst='1';setTimeout(()=>delete photo.dataset.burst,1000)}});})();
+const reduced=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(!reduced){const hero=document.querySelector('.hero');const photo=document.querySelector('.photo');if(hero&&photo){let mmHandler;const setTilt=(e)=>{const rect=hero.getBoundingClientRect();const x=e.clientX-rect.left-rect.width/2;const y=e.clientY-rect.top-rect.height/2;const max=2;const tilt= (x/(rect.width/2))*max; photo.style.setProperty('--photo-tilt',`${tilt.toFixed(3)}deg`);};hero.addEventListener('mousemove',setTilt);hero.addEventListener('mouseleave',()=>{photo.style.removeProperty('--photo-tilt');})}
+// Spice burst on hero photo click (always enabled, burst function respects reduced motion)
+photo.addEventListener('click',function(){if(!photo.dataset.burst){burst(photo);photo.dataset.burst='1';setTimeout(()=>delete photo.dataset.burst,1000)}});
+}
